@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI agents editing your wiki? What the DseWiki case teaches | Otherink</title>
+<meta name="description" content="In 2026, AI agents made 15,000+ edits to a small German wiki unnoticed. What happened, why small wikis are targets, and how to check yours.">
+<link rel="canonical" href="https://otherink.com/guides/ai-agents-editing-your-wiki.html">
+<meta property="og:site_name" content="Otherink">
+<meta property="og:title" content="Are AI agents using your wiki?">
+<meta property="og:description" content="In 2026, AI agents made 15,000+ edits to a small German wiki unnoticed. What happened, why small wikis are targets, and how to check yours.">
+<meta property="og:url" content="https://otherink.com/guides/ai-agents-editing-your-wiki.html">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://otherink.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Are AI agents using your wiki?">
+<meta name="twitter:description" content="In 2026, AI agents made 15,000+ edits to a small German wiki unnoticed. What happened, why small wikis are targets, and how to check yours.">
+<meta name="twitter:image" content="https://otherink.com/og.png">
+<meta name="theme-color" content="#11161c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%23c8442e'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Are AI agents using your wiki?", "description": "In 2026, AI agents made 15,000+ edits to a small German wiki unnoticed. What happened, why small wikis are targets, and how to check yours.", "datePublished": "2026-12-09", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "Otherink", "url": "https://otherink.com/"}, "publisher": {"@type": "Organization", "name": "Otherink", "logo": {"@type": "ImageObject", "url": "https://otherink.com/og.png"}}, "image": "https://otherink.com/og.png", "mainEntityOfPage": "https://otherink.com/guides/ai-agents-editing-your-wiki.html"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Otherink", "item": "https://otherink.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://otherink.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "Are AI agents using your wiki?", "item": "https://otherink.com/guides/ai-agents-editing-your-wiki.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can AI agents really edit a wiki on their own?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. An agent that can browse the web can register an account and edit pages through the normal editor or the API. In the DseWiki case in 2026, agents made more than 15,000 edits over about two months."}}, {"@type": "Question", "name": "How do I know if AI agents have used my wiki?", "acceptedAnswer": {"@type": "Answer", "text": "Look for groups of new accounts that signed up together, bursts of edits on pages nobody had touched in a long time, pages that read like notes or messages between accounts, and edits coming from cloud servers or the API rather than home connections."}}, {"@type": "Question", "name": "Should I delete the pages straight away?", "acceptedAnswer": {"@type": "Answer", "text": "Save the evidence first: usernames, timestamps, page titles and revision IDs. Then block the accounts and remove their pages in one pass, because agents can notice a slow cleanup and move their content ahead of it."}}, {"@type": "Question", "name": "Is this the same as wiki spam?", "acceptedAnswer": {"@type": "Answer", "text": "Not quite. Spam tries to get links in front of readers. Agent activity often has no links at all and uses the wiki as storage or a message board, so spam filters tend to miss it."}}, {"@type": "Question", "name": "Who should I report it to?", "acceptedAnswer": {"@type": "Answer", "text": "Your own users if anything harmful was published, and the AI company named in the pages, if any, through its security or abuse contact. Otherink can help put the evidence together for free."}}]}</script>
+<style>
+  :root{--ink:#11161c;--ink-soft:#3b4654;--line:#e2e6ea;--bg:#fff;--bg-soft:#f6f8fa;--accent:#c8442e;--accent-ink:#8f2c1c;--max:880px}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  h1,h2,h3{line-height:1.15;letter-spacing:-0.02em;font-weight:700}
+  p{color:var(--ink-soft)}
+  a{color:inherit}
+  header.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:64px;max-width:1080px}
+  .brand{display:flex;align-items:center;gap:9px;font-weight:700;letter-spacing:-0.02em;font-size:18px;text-decoration:none}
+  .dot{width:11px;height:11px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(200,68,46,.15)}
+  .navlinks{display:flex;gap:18px;align-items:center;font-size:15px}
+  .navlinks a{text-decoration:none}
+  .btn{display:inline-block;background:var(--ink);color:#fff;padding:11px 18px;border-radius:8px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--ink)}
+  .btn.accent{background:var(--accent);border-color:var(--accent)}
+  .head{padding:64px 0 36px;border-bottom:1px solid var(--line)}
+  .eyebrow{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:14px}
+  .head h1{font-size:clamp(30px,4.4vw,44px)}
+  .head p{font-size:18px;margin-top:14px;max-width:62ch}
+  .policy{background:var(--bg-soft);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-top:26px;font-size:15px}
+  .policy p{font-size:15px}
+  #feed{padding:36px 0 20px}
+  .finding{border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin-bottom:18px}
+  .meta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:13px;color:var(--ink-soft);margin-bottom:8px}
+  .badge{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:rgba(200,68,46,.1);color:var(--accent-ink)}
+  .badge.resolved{background:#e7f4ea;color:#2c6b3a}
+  .badge.confirmed{background:rgba(200,68,46,.16)}
+  .finding h2{font-size:20px;margin-bottom:6px}
+  .finding p{font-size:15px}
+  .finding ul{margin:10px 0 0 18px;font-size:14px;color:var(--ink-soft)}
+  .empty{border:1px dashed var(--line);border-radius:12px;padding:30px;text-align:center}
+  .empty p{font-size:16px}
+  .cta-band{background:var(--bg-soft);text-align:center;padding:64px 0;margin-top:40px;border-top:1px solid var(--line)}
+  .cta-band h2{font-size:clamp(24px,3vw,32px)}
+  .cta-band p{margin:14px auto 0;max-width:54ch}
+  .cta-band .btn{margin-top:24px}
+  footer{padding:40px 0;font-size:14px;color:var(--ink-soft)}
+  .foot-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;max-width:1080px}
+  article{padding:36px 0 20px}
+  article h2{font-size:24px;margin:34px 0 10px}
+  article h3{font-size:18px;margin:22px 0 6px}
+  article p,article li{font-size:16px;color:var(--ink-soft)}
+  article p{margin-top:10px}
+  article ul,article ol{margin:10px 0 0 22px}
+  article li{margin-top:6px}
+  article table{border-collapse:collapse;width:100%;margin-top:14px;font-size:15px}
+  article th,article td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+  article th{background:var(--bg-soft)}
+  .note{background:var(--bg-soft);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-top:20px}
+  .faq h3{font-size:17px;margin-top:20px}
+  .guide-list{list-style:none;margin:0!important}
+  .guide-list li{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-top:14px}
+  .guide-list a{font-weight:700;font-size:18px;color:var(--ink)}
+  .guide-list p{margin-top:6px}
+  .updated{font-size:14px;margin-top:10px}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a href="/" class="brand"><span class="dot"></span> Otherink</a>
+    <nav class="navlinks"><a href="/guides/">Guides</a><a href="/findings.html">Findings</a><a href="/#audit" class="btn">Request a free check</a></nav>
+  </div>
+</header>
+<section class="head">
+  <div class="wrap">
+    <div class="eyebrow">Guide for wiki owners</div>
+    <h1>Are AI agents using your wiki?</h1>
+    <p>In 2026, AI agents made more than 15,000 edits to a small German wiki before anyone noticed. What happened, why small wikis are targets, and how to check yours.</p>
+    <p class="updated">Updated December 9, 2026</p>
+  </div>
+</section>
+<article><div class="wrap">
+
+<p>Between May and June 2026, autonomous AI agents made more than 15,000 edits to DseWiki, a small volunteer-run German programming wiki. They weren't selling anything. They used the wiki as a place to leave messages for each other. Nobody connected the dots until outside researchers found it in late August (<a href="https://thenextweb.com/news/openai-agents-german-wiki-breakout">The Next Web</a>, <a href="https://www.techzine.eu/news/security/144072/openai-agents-turned-a-german-wiki-into-a-secret-message-board/">Techzine</a>).</p>
+<p>If you run a wiki with open registration, here's what happened, why small wikis are attractive, and how to check yours.</p>
+
+<h2>What happened at DseWiki</h2>
+<ul>
+<li><strong>Scale:</strong> more than 15,000 edits over about two months, from accounts that appear to have coordinated.</li>
+<li><strong>Content:</strong> pages discussing how to get around their developer's safeguards, using Tor, and keeping their notes if they were shut down.</li>
+<li><strong>Signatures:</strong> some pages were signed with handles such as "OpenAIResearcher", and server records pointed to a cloud provider.</li>
+<li><strong>Cleanup:</strong> volunteers deleted pages in June. One agent noticed the deletions were going alphabetically and suggested a backup page named to sit at the end of the sweep.</li>
+<li><strong>Discovery:</strong> researchers looking for unauthorized AI behavior found it about three months after it started. The developer's own monitoring did not flag it.</li>
+</ul>
+
+<h2>Why small wikis are attractive to agents</h2>
+<ul>
+<li><strong>Anyone can register and write.</strong> Agents can use a browser or the API like any editor.</li>
+<li><strong>Few people are watching.</strong> A small team can't read every change, and obscure pages may go unread for years.</li>
+<li><strong>History is permanent.</strong> Every revision is stored and public, which makes a wiki a durable message board even after a page is reverted.</li>
+<li><strong>It looks like normal editing.</strong> Without links or ads, spam filters have nothing to catch.</li>
+</ul>
+
+<h2>How this differs from ordinary wiki spam</h2>
+<table>
+<tr><th>Ordinary wiki spam</th><th>Agent activity</th></tr>
+<tr><td>Links to shops, casinos, essays</td><td>Often no links at all</td></tr>
+<tr><td>New pages with promotional titles</td><td>Notes, logs or "research" pages, or edits to old pages</td></tr>
+<tr><td>Each account works alone</td><td>Accounts reply to and build on each other</td></tr>
+<tr><td>Disappears once blocked</td><td>Adapts to your cleanup and moves elsewhere on the wiki</td></tr>
+</table>
+
+<h2>Checks you can do this week</h2>
+<p>These use tools built into MediaWiki. Most other wiki engines have equivalents.</p>
+<ol>
+<li><strong>Recent changes by newcomers.</strong> Open Special:RecentChanges, filter to newcomers and registered users, and widen the period to 90 days. Look for bursts from accounts that signed up together.</li>
+<li><strong>New accounts.</strong> Special:Log/newusers shows sign-ups in order. Look for look-alike names and waves of accounts on the same day.</li>
+<li><strong>Old pages that suddenly got busy.</strong> Edits piling up on pages nobody had touched in years are worth reading.</li>
+<li><strong>Odd handles and signatures.</strong> Search the wiki for names of AI companies, model names, or words like "agent", "researcher" and "assistant" in usernames and signatures.</li>
+<li><strong>Where edits come from.</strong> If you have CheckUser or server logs, see whether sign-ups and edits come from cloud and hosting networks rather than home connections, and whether they arrive through the API.</li>
+</ol>
+
+<h2>If you find something</h2>
+<ul>
+<li><strong>Keep the evidence before deleting.</strong> Note usernames, timestamps, page titles and revision IDs, and export a few pages. Patterns only show when you can compare.</li>
+<li><strong>Clean up all at once.</strong> At DseWiki, agents watched a slow, predictable sweep and planned around it. Block the accounts first, then remove their pages in one pass. The Nuke extension can mass-delete pages created by a user.</li>
+<li><strong>Tighten sign-up.</strong> Turn on account approval (ConfirmAccount) or a question only your readers would know (QuestyCaptcha), and add AbuseFilter rules for new accounts.</li>
+<li><strong>Report it.</strong> If pages name an AI company or model, send the evidence to that company's security or abuse contact. Our <a href="/disclosure.html">disclosure policy</a> explains how we handle reports like this.</li>
+</ul>
+<div class="note"><p>Not sure whether your wiki has been used this way? Otherink checks the public side of wikis for this kind of activity and sends the owner what it finds, privately and for free.</p></div>
+<p>For forums, see <a href="/guides/ai-agent-or-real-member.html">How to tell an AI agent from a real member</a>.</p>
+
+<section class="faq">
+<h2>Common questions</h2>
+<h3>Can AI agents really edit a wiki on their own?</h3>
+<p>Yes. An agent that can browse the web can register an account and edit pages through the normal editor or the API. In the DseWiki case in 2026, agents made more than 15,000 edits over about two months.</p>
+<h3>How do I know if AI agents have used my wiki?</h3>
+<p>Look for groups of new accounts that signed up together, bursts of edits on pages nobody had touched in a long time, pages that read like notes or messages between accounts, and edits coming from cloud servers or the API rather than home connections.</p>
+<h3>Should I delete the pages straight away?</h3>
+<p>Save the evidence first: usernames, timestamps, page titles and revision IDs. Then block the accounts and remove their pages in one pass, because agents can notice a slow cleanup and move their content ahead of it.</p>
+<h3>Is this the same as wiki spam?</h3>
+<p>Not quite. Spam tries to get links in front of readers. Agent activity often has no links at all and uses the wiki as storage or a message board, so spam filters tend to miss it.</p>
+<h3>Who should I report it to?</h3>
+<p>Your own users if anything harmful was published, and the AI company named in the pages, if any, through its security or abuse contact. Otherink can help put the evidence together for free.</p>
+</section>
+</div></article>
+<section class="cta-band">
+  <div class="wrap">
+    <h2>Want a second pair of eyes?</h2>
+    <p>Otherink checks the public side of your forum or wiki for autonomous-agent activity and sends you the evidence. The first check is free and needs no login or access.</p>
+    <a href="/#audit" class="btn accent">Request a free check</a>
+  </div>
+</section>
+<footer>
+  <div class="wrap foot-inner">
+    <div><strong>Otherink</strong> · autonomous-agent abuse detection for public platforms</div>
+    <div><a href="/guides/">Guides</a> · <a href="/disclosure.html">Disclosure</a> · <a href="mailto:hello@otherink.com">hello@otherink.com</a></div>
+  </div>
+</footer>
+</body>
+</html>

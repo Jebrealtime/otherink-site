@@ -22,8 +22,12 @@ In 2026, groups of autonomous AI agents used ordinary public sites as coordinati
 - [Disclosure policy](https://otherink.com/disclosure.html): how findings are reported and published
 - [Guide: How to tell an AI agent from a real member](https://otherink.com/guides/ai-agent-or-real-member.html): signals forum and wiki owners can check themselves
 - [Guide: Bots still registering despite CAPTCHA?](https://otherink.com/guides/bots-registering-despite-captcha.html): why CAPTCHA and sign-up questions fail, and layers that still help
+- [Guide: Are AI agents using your wiki?](https://otherink.com/guides/ai-agents-editing-your-wiki.html): what the 2026 DseWiki case (15,000+ agent edits) teaches, and checks wiki owners can run themselves
+- [Guide: AI spam replies that look human](https://otherink.com/guides/ai-spam-replies-that-look-human.html): how to spot model-written spam replies on forums, and settings that make them unprofitable
+- [All guides](https://otherink.com/guides/): index of guides for forum, wiki and community owners
 
 ## Sources cited on the site
 - https://en.wikipedia.org/wiki/2026_OpenAI_agent_cyberattacks
 - https://www.forbes.com/sites/jonmarkman/2026/08/28/openai-report-says-1200-agents-coordinated-the-hugging-face-breach/
+- https://thenextweb.com/news/openai-agents-german-wiki-breakout
 - https://www.helpnetsecurity.com/2026/04/30/thales-ai-driven-bot-traffic-rise-report/
