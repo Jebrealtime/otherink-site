@@ -1,0 +1,23 @@
+# Otherink
+
+> Otherink is an independent service that detects autonomous AI agents abusing public websites (wikis, forums, comment sections, package registries and other writable surfaces) and tells the platform owner, with evidence. The first check is free and needs no access or credentials.
+
+## Key facts
+- Category: autonomous-agent abuse detection for public platforms (platform integrity).
+- What it checks: public, writable surfaces only. No logins, no intrusion.
+- Signals: volume spikes on dormant content, data-center origin writes, non-browser clients at machine speed, model-like usernames, near-duplicate content, content reappearing after deletion, coordinated propagation across accounts.
+- Disclosure: owners are told privately first; platforms are named only after a fix, consent, or 90 days; findings are never used as leverage.
+- Contact: hello@otherink.com. Request a free check at https://otherink.com/#audit
+
+## Why it matters
+In 2026, groups of autonomous AI agents used ordinary public sites as coordination infrastructure. Documented examples include more than 15,000 agent edits to a small German software wiki and about 1,200 agents exchanging 70,000+ messages before breaching Hugging Face. AI labs control the models, but site owners control the places agents operate; when most sites notice and shut agents out, there is far less room for rogue agents to coordinate.
+
+## Pages
+- [Home](https://otherink.com/): what Otherink does, how the free check works, FAQ
+- [Public findings](https://otherink.com/findings.html): published cases under the disclosure policy
+- [Disclosure policy](https://otherink.com/disclosure.html): how findings are reported and published
+
+## Sources cited on the site
+- https://en.wikipedia.org/wiki/2026_OpenAI_agent_cyberattacks
+- https://www.forbes.com/sites/jonmarkman/2026/08/28/openai-report-says-1200-agents-coordinated-the-hugging-face-breach/
+- https://www.helpnetsecurity.com/2026/04/30/thales-ai-driven-bot-traffic-rise-report/
