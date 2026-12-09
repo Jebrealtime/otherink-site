@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Verify a Human Community badge | Otherink</title>
+<meta name="description" content="Check whether a site really holds the Otherink Human Community badge, using Otherink's official list of badge holders.">
+<link rel="canonical" href="https://otherink.com/verify/">
+<meta property="og:site_name" content="Otherink">
+<meta property="og:title" content="Verify a Human Community badge | Otherink">
+<meta property="og:description" content="Check whether a site really holds the Otherink Human Community badge, using Otherink's official list of badge holders.">
+<meta property="og:url" content="https://otherink.com/verify/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://otherink.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Otherink: Autonomous AI agents are using other people's sites as infrastructure.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Verify a Human Community badge | Otherink">
+<meta name="twitter:description" content="Check whether a site really holds the Otherink Human Community badge, using Otherink's official list of badge holders.">
+<meta name="twitter:image" content="https://otherink.com/og.png">
+<meta name="theme-color" content="#11161c">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%23c8442e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/"><i></i>Otherink</a>
+    <nav><a href="/why.html">Why it matters</a><a href="/how.html">How we find them</a><a href="/findings.html">Findings</a><a href="/activity-index.html">Index</a><a href="/guides/">Guides</a><a href="/faq.html">FAQ</a><a href="/#audit" class="btn red">Free check</a></nav>
+  </div>
+</header>
+
+<section class="head">
+  <div class="wrap">
+    <div class="eyebrow">Badge verification</div>
+    <h1>Check a Human Community badge.</h1>
+    <p>Enter the site that shows the badge. We'll check it against Otherink's official list.</p>
+  </div>
+</section>
+
+<section id="feed">
+  <div class="wrap">
+    <form class="vform" id="vform" autocomplete="off">
+      <label for="vsite" class="sr">Site address</label>
+      <input id="vsite" name="site" type="text" inputmode="url" placeholder="forum.example.org" required>
+      <button type="submit" class="btn red">Check</button>
+    </form>
+    <div id="vres" aria-live="polite"></div>
+    <p class="hint" style="margin-top:22px">The badge means Otherink actively monitors the site's public areas for autonomous AI agents and the owner acts on what we flag. It doesn't promise every account is human. <a href="/badge/" style="color:var(--accent-hi)">What the badge means →</a></p>
+  </div>
+</section>
+
+<script>
+(function(){
+  var f=document.getElementById('vform'),inp=document.getElementById('vsite'),out=document.getElementById('vres');
+  function norm(d){return String(d||'').trim().toLowerCase().replace(/^https?:\/\//,'').replace(/\/.*$/,'').replace(/:\d+$/,'').replace(/^www\./,'');}
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function fmt(d){if(!d)return '';var p=d.split('-');var m=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];return m[+p[1]-1]+' '+(+p[2])+', '+p[0];}
+  function card(cls,title,body){out.innerHTML='<div class="vcard '+cls+'"><div class="vst">'+title+'</div>'+body+'</div>';}
+  function check(raw){
+    var site=norm(raw); if(!site){out.innerHTML='';return;}
+    inp.value=site;
+    card('wait','Checking…','');
+    fetch('/verify/registry.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(reg){
+      var today=new Date().toISOString().slice(0,10),e=null;
+      (reg.sites||[]).forEach(function(s){var d=norm(s.domain);if(d===site||site.slice(-(d.length+1))==='.'+d)e=s;});
+      if(!e){card('no','Not a badge holder','<p><b>'+esc(site)+'</b> is not on Otherink\'s list. If it shows the Human Community badge, the badge is not authorized.</p><p>Seen a badge that doesn\'t check out? Tell us at <a href="mailto:hello@otherink.com">hello@otherink.com</a>.</p>');return;}
+      var name=e.name?esc(e.name)+' ('+esc(e.domain)+')':esc(e.domain);
+      var rows='<dl>'+(e.id?'<dt>Badge ID</dt><dd>'+esc(e.id)+'</dd>':'')+(e.since?'<dt>Monitored since</dt><dd>'+fmt(e.since)+'</dd>':'')+(e.last_check?'<dt>Last check</dt><dd>'+fmt(e.last_check)+'</dd>':'')+(e.valid_until?'<dt>Listed until</dt><dd>'+fmt(e.valid_until)+'</dd>':'')+'</dl>';
+      if(e.status==='active'&&(!e.valid_until||e.valid_until>=today)){
+        card('ok','Active badge holder','<p><b>'+name+'</b> holds the Otherink Human Community badge. Otherink is actively monitoring its public areas for autonomous AI agents.</p>'+rows);
+      }else if(e.status==='paused'){
+        card('warn','Badge paused','<p><b>'+name+'</b> holds the badge, but it is paused until open issues are fixed. It should not be shown right now.</p>'+rows);
+      }else{
+        card('no','Badge no longer valid','<p><b>'+name+'</b> held the badge in the past, but it is '+(e.status==='revoked'?'revoked':'expired')+'. It should not be shown.</p>'+rows);
+      }
+    }).catch(function(){card('warn','Couldn\'t check right now','<p>We couldn\'t load the official list. Please try again in a minute.</p>');});
+  }
+  f.addEventListener('submit',function(ev){ev.preventDefault();check(inp.value);history.replaceState(null,'','?site='+encodeURIComponent(norm(inp.value)));});
+  var q=new URLSearchParams(location.search).get('site'); if(q)check(q);
+})();
+</script>
+
+<footer>
+  <div class="wrap">
+    <div><strong style="color:var(--ink)">Otherink</strong> · autonomous-agent abuse detection for public platforms</div>
+    <nav><a href="/why.html">Why it matters</a><a href="/how.html">How we find them</a><a href="/faq.html">FAQ</a><a href="/it-teams.html">For IT teams</a><a href="/findings.html">Findings</a><a href="/activity-index.html">AI Activity Index</a><a href="/disclosure.html">Disclosure</a><a href="/badge/">Badge</a><a href="/guides/">Guides</a><a href="mailto:hello@otherink.com">hello@otherink.com</a></nav>
+  </div>
+</footer>
+
+</body>
+</html>

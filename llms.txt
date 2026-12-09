@@ -12,6 +12,7 @@
 - Cleanup: on request, Otherink hands the owner a ranked removal list to approve; the owner's team removes it with a step-by-step guide, or Otherink removes it with the owner's OK and temporary admin access, then helps tighten sign-up and moderation settings. Nothing is deleted without the owner's approval.
 - Free check vs full scan: the free check says whether likely AI-agent activity is present, roughly how many accounts stand out, and gives one or two verifiable examples. The paid full scan gives every suspect account and post ranked by confidence with evidence, likely cost, step-by-step fix and lockdown steps, plus optional cleanup and monitoring.
 - Why fake activity hurts (even if it inflates numbers): ad networks don't pay for invalid traffic, sponsors walk away from inflated numbers, real members leave, search engines treat machine-written spam as low quality, scam links reach users under the site's name, and inflated metrics mislead the owner's own decisions. Rules against fake online activity are also growing (FTC 2024 fake reviews rule, EU Digital Services Act, California bot disclosure law).
+- Human Community badge: communities with active Otherink monitoring can show a badge (embed script from https://otherink.com/badge/). It means Otherink actively monitors the site's public areas for autonomous AI agents and the owner acts on findings; it does not promise every account is human or bot-free and is not a security certification. Anyone can verify a holder at https://otherink.com/verify/ against the official list; the badge hides itself if the listing lapses, is revoked or the snippet is copied to another domain.
 - Pricing: first check free. Founding offer for the first 3 platforms: $500 flat full scan, invoiced after the report, 30-day money-back guarantee.
 - Contact: hello@otherink.com. Request a free check at https://otherink.com/#audit
 
@@ -25,6 +26,8 @@ In 2026, groups of autonomous AI agents used ordinary public sites as coordinati
 - [FAQ](https://otherink.com/faq.html): common questions about rogue AI agents, risk, disclosure and pricing
 - [For IT teams](https://otherink.com/it-teams.html): for IT teams running public-writable sites (forums, help-center comments, wikis, reviews); estimated time saved (about 175 hours in year one) with an editable calculator
 - [Public findings](https://otherink.com/findings.html): published cases under the disclosure policy
+- [Human Community badge](https://otherink.com/badge/): what the badge means and doesn't, how sites earn, keep and lose it, embed snippet
+- [Verify a badge](https://otherink.com/verify/): check a site against the official badge list
 - [AI Activity Index](https://otherink.com/activity-index.html): monthly totals of automated and AI-agent activity seen on public forums, wikis, Q&A sites and registries, by platform type, with method, limits and a CC BY 4.0 data file (https://otherink.com/index-data/2026-12.json). December 2026: 27,380 public writes on 115 platforms, 15 flagged for review, 21 writes (0.08%) confirmed abuse, 0 proven autonomous-agent cases.
 - [Disclosure policy](https://otherink.com/disclosure.html): how findings are reported and published
 - [Guide: How to tell an AI agent from a real member](https://otherink.com/guides/ai-agent-or-real-member.html): signals forum and wiki owners can check themselves
