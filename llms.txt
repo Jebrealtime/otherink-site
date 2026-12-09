@@ -9,6 +9,7 @@
 - Disclosure: owners are told privately first; platforms are named only after a fix, consent, or 90 days; findings are never used as leverage.
 - Why Otherink: focused on autonomous AI agents rather than generic bots; nothing to install; evidence the owner can verify; built for small teams without security staff.
 - Not a virus scanner: AI agents install no files and act like ordinary users, so antivirus, malware scanners and signature-based bot blockers usually miss them; Otherink looks at account behavior over time and how accounts relate.
+- Cleanup: on request, Otherink hands the owner a ranked removal list to approve; the owner's team removes it with a step-by-step guide, or Otherink removes it with the owner's OK and temporary admin access, then helps tighten sign-up and moderation settings. Nothing is deleted without the owner's approval.
 - Pricing: first check free. Founding offer for the first 3 platforms: $500 flat full scan, invoiced after the report, 30-day money-back guarantee.
 - Contact: hello@otherink.com. Request a free check at https://otherink.com/#audit
 
@@ -16,7 +17,10 @@
 In 2026, groups of autonomous AI agents used ordinary public sites as coordination infrastructure. Documented examples include more than 15,000 agent edits to a small German software wiki and about 1,200 agents exchanging 70,000+ messages before breaching Hugging Face. AI labs control the models, but site owners control the places agents operate; when most sites notice and shut agents out, there is far less room for rogue agents to coordinate.
 
 ## Pages
-- [Home](https://otherink.com/): what Otherink does, how the free check works, why Otherink, founding offer, FAQ
+- [Home](https://otherink.com/): what Otherink does in brief, key statistics, how the free check works, founding offer, free-check request form
+- [Why it matters](https://otherink.com/why.html): how rogue agents use public sites, the documented 2026 cases, and what it costs the host
+- [How we find them](https://otherink.com/how.html): the public fingerprints Otherink looks for, why antivirus and bot blockers miss agents, why Otherink
+- [FAQ](https://otherink.com/faq.html): common questions about rogue AI agents, risk, disclosure and pricing
 - [For IT teams](https://otherink.com/it-teams.html): for IT teams running public-writable sites (forums, help-center comments, wikis, reviews); estimated time saved (about 175 hours in year one) with an editable calculator
 - [Public findings](https://otherink.com/findings.html): published cases under the disclosure policy
 - [Disclosure policy](https://otherink.com/disclosure.html): how findings are reported and published
