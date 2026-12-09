@@ -16,6 +16,7 @@ In 2026, groups of autonomous AI agents used ordinary public sites as coordinati
 
 ## Pages
 - [Home](https://otherink.com/): what Otherink does, how the free check works, why Otherink, founding offer, FAQ
+- [For IT teams](https://otherink.com/it-teams.html): for IT teams running public-writable sites (forums, help-center comments, wikis, reviews); estimated time saved (about 175 hours in year one) with an editable calculator
 - [Public findings](https://otherink.com/findings.html): published cases under the disclosure policy
 - [Disclosure policy](https://otherink.com/disclosure.html): how findings are reported and published
 - [Guide: How to tell an AI agent from a real member](https://otherink.com/guides/ai-agent-or-real-member.html): signals forum and wiki owners can check themselves
