@@ -242,3 +242,8 @@ section.faq p{font-size:16px;margin-top:6px}
 .tier li::before{content:"";position:absolute;left:2px;top:7px;width:10px;height:6px;border-left:2px solid var(--accent-hi);border-bottom:2px solid var(--accent-hi);transform:rotate(-45deg)}
 .tier:not(.paid) li::before{border-color:var(--mute)}
 .tfoot{font-size:14px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line);color:var(--ink)}
+
+.c5{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:1100px){.c5{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:860px){.c5{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.c5{grid-template-columns:1fr}}
