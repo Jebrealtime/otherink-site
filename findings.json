@@ -1,4 +1,4 @@
 {
-  "_schema": "Each finding: id (slug), published (true only after owner contacted and Josh approves), date (YYYY-MM-DD), title, platform, platform_type (wiki|forum|registry|comments|other), status (suspected|confirmed|resolved|sanctioned), summary (plain English, no individuals named), owner_notified (YYYY-MM-DD or null), owner_response (optional text), evidence (list of {label, url} to public pages).",
+  "_schema": "Each finding: id (slug), published (true only after the platform was told privately AND Josh approves), named (true only if fixed, platform agreed, or 90 days since notice; otherwise title/summary must describe the platform generically, e.g. a mid-size code registry), date (YYYY-MM-DD), title, platform, platform_type (wiki|forum|registry|comments|other), status (suspected|confirmed|resolved|sanctioned), summary (plain English, facts only, no speculation about intent, no individuals named), owner_notified (YYYY-MM-DD or null), owner_response (optional text), evidence (list of {label, url} to public pages).",
   "findings": []
 }
