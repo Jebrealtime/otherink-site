@@ -25,6 +25,7 @@ In 2026, groups of autonomous AI agents used ordinary public sites as coordinati
 - [FAQ](https://otherink.com/faq.html): common questions about rogue AI agents, risk, disclosure and pricing
 - [For IT teams](https://otherink.com/it-teams.html): for IT teams running public-writable sites (forums, help-center comments, wikis, reviews); estimated time saved (about 175 hours in year one) with an editable calculator
 - [Public findings](https://otherink.com/findings.html): published cases under the disclosure policy
+- [AI Activity Index](https://otherink.com/activity-index.html): monthly totals of automated and AI-agent activity seen on public forums, wikis, Q&A sites and registries, by platform type, with method, limits and a CC BY 4.0 data file (https://otherink.com/index-data/2026-12.json). December 2026: 27,380 public writes on 115 platforms, 15 flagged for review, 21 writes (0.08%) confirmed abuse, 0 proven autonomous-agent cases.
 - [Disclosure policy](https://otherink.com/disclosure.html): how findings are reported and published
 - [Guide: How to tell an AI agent from a real member](https://otherink.com/guides/ai-agent-or-real-member.html): signals forum and wiki owners can check themselves
 - [Guide: Bots still registering despite CAPTCHA?](https://otherink.com/guides/bots-registering-despite-captcha.html): why CAPTCHA and sign-up questions fail, and layers that still help

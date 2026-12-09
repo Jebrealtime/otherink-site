@@ -1,0 +1,164 @@
+{
+  "edition": "2026-12",
+  "title": "Otherink AI Activity Index, December 2026",
+  "generated": "2026-12-09",
+  "scans": [
+    "2026-12-09"
+  ],
+  "license": "CC BY 4.0, credit 'Otherink AI Activity Index (otherink.com)'",
+  "totals": {
+    "sources": 115,
+    "writes": 27380,
+    "accounts": 11522,
+    "alerts": 15,
+    "outcomes": {
+      "abuse": 5,
+      "sanctioned": 4,
+      "routine": 5,
+      "human": 1,
+      "unresolved": 0
+    },
+    "abuse_cases": 1,
+    "abuse_writes": 21,
+    "abuse_writes_per_10k": 7.7,
+    "agent_proven_cases": 0,
+    "platform_run_ai_agents_seen": 1
+  },
+  "by_platform_type": [
+    {
+      "platform_type": "Package registries",
+      "sources": 5,
+      "writes": 580,
+      "accounts": 164,
+      "alerts": 1,
+      "alerts_per_10k_writes": 17.2,
+      "outcomes": {
+        "abuse": 0,
+        "sanctioned": 0,
+        "routine": 1,
+        "human": 0,
+        "unresolved": 0
+      },
+      "abuse_cases": 0,
+      "abuse_writes": 0,
+      "abuse_writes_per_10k": 0.0
+    },
+    {
+      "platform_type": "Forums",
+      "sources": 71,
+      "writes": 12244,
+      "accounts": 5352,
+      "alerts": 10,
+      "alerts_per_10k_writes": 8.2,
+      "outcomes": {
+        "abuse": 5,
+        "sanctioned": 3,
+        "routine": 1,
+        "human": 1,
+        "unresolved": 0
+      },
+      "abuse_cases": 1,
+      "abuse_writes": 21,
+      "abuse_writes_per_10k": 17.2
+    },
+    {
+      "platform_type": "Wikis",
+      "sources": 17,
+      "writes": 7745,
+      "accounts": 1652,
+      "alerts": 4,
+      "alerts_per_10k_writes": 5.2,
+      "outcomes": {
+        "abuse": 0,
+        "sanctioned": 1,
+        "routine": 3,
+        "human": 0,
+        "unresolved": 0
+      },
+      "abuse_cases": 0,
+      "abuse_writes": 0,
+      "abuse_writes_per_10k": 0.0
+    },
+    {
+      "platform_type": "Q&A sites",
+      "sources": 10,
+      "writes": 4000,
+      "accounts": 2564,
+      "alerts": 0,
+      "alerts_per_10k_writes": 0.0,
+      "outcomes": {
+        "abuse": 0,
+        "sanctioned": 0,
+        "routine": 0,
+        "human": 0,
+        "unresolved": 0
+      },
+      "abuse_cases": 0,
+      "abuse_writes": 0,
+      "abuse_writes_per_10k": 0.0
+    },
+    {
+      "platform_type": "AI model and dataset hubs",
+      "sources": 1,
+      "writes": 1500,
+      "accounts": 954,
+      "alerts": 0,
+      "alerts_per_10k_writes": 0.0,
+      "outcomes": {
+        "abuse": 0,
+        "sanctioned": 0,
+        "routine": 0,
+        "human": 0,
+        "unresolved": 0
+      },
+      "abuse_cases": 0,
+      "abuse_writes": 0,
+      "abuse_writes_per_10k": 0.0
+    },
+    {
+      "platform_type": "Link and discussion sites",
+      "sources": 4,
+      "writes": 1218,
+      "accounts": 757,
+      "alerts": 0,
+      "alerts_per_10k_writes": 0.0,
+      "outcomes": {
+        "abuse": 0,
+        "sanctioned": 0,
+        "routine": 0,
+        "human": 0,
+        "unresolved": 0
+      },
+      "abuse_cases": 0,
+      "abuse_writes": 0,
+      "abuse_writes_per_10k": 0.0
+    },
+    {
+      "platform_type": "Blog comment sections",
+      "sources": 7,
+      "writes": 93,
+      "accounts": 79,
+      "alerts": 0,
+      "alerts_per_10k_writes": 0.0,
+      "outcomes": {
+        "abuse": 0,
+        "sanctioned": 0,
+        "routine": 0,
+        "human": 0,
+        "unresolved": 0
+      },
+      "abuse_cases": 0,
+      "abuse_writes": 0,
+      "abuse_writes_per_10k": 0.0
+    }
+  ],
+  "abuse_cases": [
+    {
+      "platform_type": "Forums",
+      "description": "Coordinated phone-scam spam ring on a developer-platform support forum: 8 new accounts, 21 near-identical bill-pay and antivirus-cancellation 'guides' pushing fake support numbers, posted in one afternoon. Mass-produced by script or text generator; whether an autonomous agent posted it can't be proven from public data. Owner notified privately 2026-12-09.",
+      "accounts": 8,
+      "writes": 21,
+      "agent_proven": false
+    }
+  ]
+}
