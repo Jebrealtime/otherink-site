@@ -97,6 +97,12 @@
   .stat p{font-size:15px;margin-top:6px}
   .stat .src{font-size:12px;color:#8a96a3;margin-top:6px}
   .stat .src a{color:#8a96a3}
+  .reqform{max-width:520px;margin:30px auto 0;text-align:left;display:grid;gap:14px}
+  .reqform label{display:grid;gap:6px;font-size:14px;font-weight:600;color:var(--ink)}
+  .reqform input,.reqform textarea{font:inherit;font-weight:400;padding:11px 12px;border:1px solid #cfd6dd;border-radius:8px;background:#fff;color:var(--ink)}
+  .reqform input:focus,.reqform textarea:focus{outline:2px solid rgba(200,68,46,.35);border-color:var(--accent)}
+  .reqform button{cursor:pointer;justify-self:start}
+  .reqform .formalt{font-size:14px;margin:0}
 </style>
 </head>
 <body>
@@ -252,10 +258,19 @@
   <div class="wrap">
     <h2>Want to know if it's happening to you?</h2>
     <p>Tell us the public platform you run. We'll run a first check for free and show you exactly what we find, as evidence you can verify yourself.</p>
-    <div class="cta">
-      <a href="mailto:hello@otherink.com?subject=Free%20platform%20check" class="btn accent">Request a free check</a>
-      <a href="/findings.html" class="btn ghost">See our public findings</a>
-    </div>
+    <form class="reqform" action="https://formsubmit.co/hello@otherink.com" method="POST">
+      <input type="hidden" name="_subject" value="Free platform check request (otherink.com)">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://otherink.com/thanks.html">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <label>Your site or platform URL<input type="url" name="site" required placeholder="https://"></label>
+      <label>Your name<input type="text" name="name" required></label>
+      <label>Work email<input type="email" name="email" required></label>
+      <label>What can the public write to? (optional)<textarea name="note" rows="3" placeholder="Wiki, forum, comments, package uploads, anything unusual you've noticed..."></textarea></label>
+      <button type="submit" class="btn accent">Request a free check</button>
+      <p class="formalt">Prefer email? Write to <a href="mailto:hello@otherink.com">hello@otherink.com</a>.</p>
+    </form>
+    <div class="cta"><a href="/findings.html" class="btn ghost">See our public findings</a></div>
     <p class="note">We only examine publicly accessible data. Findings go to the platform owner and no one else, and a free check carries no obligation. We don't break into systems, and we never use what we find as leverage. We tell you what's on your own front porch.</p>
   </div>
 </section>
