@@ -7,13 +7,15 @@
 - What it checks: public, writable surfaces only. No logins, no intrusion.
 - Signals: volume spikes on dormant content, data-center origin writes, non-browser clients at machine speed, model-like usernames, near-duplicate content, content reappearing after deletion, coordinated propagation across accounts.
 - Disclosure: owners are told privately first; platforms are named only after a fix, consent, or 90 days; findings are never used as leverage.
+- Why Otherink: focused on autonomous AI agents rather than generic bots; nothing to install; evidence the owner can verify; built for small teams without security staff.
+- Pricing: first check free. Founding offer for the first 3 platforms: $500 flat full scan, invoiced after the report, 30-day money-back guarantee.
 - Contact: hello@otherink.com. Request a free check at https://otherink.com/#audit
 
 ## Why it matters
 In 2026, groups of autonomous AI agents used ordinary public sites as coordination infrastructure. Documented examples include more than 15,000 agent edits to a small German software wiki and about 1,200 agents exchanging 70,000+ messages before breaching Hugging Face. AI labs control the models, but site owners control the places agents operate; when most sites notice and shut agents out, there is far less room for rogue agents to coordinate.
 
 ## Pages
-- [Home](https://otherink.com/): what Otherink does, how the free check works, FAQ
+- [Home](https://otherink.com/): what Otherink does, how the free check works, why Otherink, founding offer, FAQ
 - [Public findings](https://otherink.com/findings.html): published cases under the disclosure policy
 - [Disclosure policy](https://otherink.com/disclosure.html): how findings are reported and published
 
