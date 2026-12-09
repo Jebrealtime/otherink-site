@@ -76,10 +76,40 @@
       <li>The badge is altered or used to over-claim: it's revoked.</li>
     </ul><p style="margin-top:10px">Switching off is automatic. The badge script checks our official list every time the page loads, so a site can't keep showing it after it lapses.</p></div>
 
-    <div class="finding" id="embed"><h2>Adding it to your site</h2><p>Once your site is on the list, paste this where you want the badge, usually the footer. Replace YOURDOMAIN.com with your site's domain. Add <code>data-theme="light"</code> to the link for light backgrounds.</p>
-      <pre class="snip"><code>&lt;a class=&quot;otherink-badge&quot; data-site=&quot;YOURDOMAIN.com&quot; href=&quot;https://otherink.com/verify/?site=YOURDOMAIN.com&quot;&gt;Human community, monitored by Otherink&lt;/a&gt;
-&lt;script src=&quot;https://otherink.com/badge/badge.js&quot; async&gt;&lt;/script&gt;</code></pre>
-      <p style="margin-top:10px">If scripts are blocked, visitors see a plain text link to your verify page instead. Prefer not to run our script? Ask us for a plain link version.</p></div>
+    <div class="finding" id="embed"><h2>Adding it to your site</h2><p>It takes about two minutes. Type your site's address, copy the code, then follow the steps for your platform. The badge only shows once your site is on our list.</p>
+      <div class="inst">
+        <label for="idom">Your site's address</label>
+        <input id="idom" type="text" inputmode="url" autocomplete="off" placeholder="forum.example.org">
+        <div class="ithm"><span>Badge colour</span><label><input type="radio" name="ithm" value="dark" checked> Dark</label><label><input type="radio" name="ithm" value="light"> Light (for white backgrounds)</label></div>
+      </div>
+      <div class="codebox"><div class="cbh"><span>Code for most sites</span><button type="button" class="btn red copy" data-for="snip-html">Copy code</button></div><pre class="snip" id="snip-html"></pre></div>
+    </div>
+
+    <div class="finding" id="platforms"><h2>Steps for your platform</h2>
+      <details class="plat" open><summary>Plain website (HTML)</summary><ol>
+        <li>Open the file for your site's footer, or the page where you want the badge.</li>
+        <li>Paste the code where it should appear, usually just above <code>&lt;/body&gt;</code>.</li>
+        <li>Save and upload. Done.</li></ol></details>
+      <details class="plat"><summary>WordPress</summary><ol>
+        <li>Sign in as an administrator. WordPress only lets admins save code like this.</li>
+        <li><b>Newer "block" themes:</b> go to Appearance → Editor → Patterns → Footer. Add a <b>Custom HTML</b> block, paste the code, and click Save.</li>
+        <li><b>Classic themes:</b> go to Appearance → Widgets, add a <b>Custom HTML</b> widget to your footer area, paste the code, and click Update.</li></ol></details>
+      <details class="plat"><summary>Discourse</summary><ol>
+        <li>Go to Admin → Appearance → Themes &amp; components (on older versions: Admin → Customize → Themes).</li>
+        <li>Under Components, click Install → Create new, and name it "Otherink badge".</li>
+        <li>Click <b>Edit code</b> (or Edit CSS/HTML), open <b>Common → Footer</b>, paste the code and click Save.</li>
+        <li>Add the component to your site's theme(s). The badge appears at the bottom of your forum pages.</li></ol></details>
+      <details class="plat"><summary>MediaWiki</summary><p>MediaWiki doesn't allow this kind of code in pages, so the wiki version adds the badge to every page's footer with a few lines of site JavaScript. You need the interface-admin right.</p>
+        <div class="codebox"><div class="cbh"><span>Code for MediaWiki</span><button type="button" class="btn red copy" data-for="snip-mw">Copy code</button></div><pre class="snip" id="snip-mw"></pre></div><ol>
+        <li>Go to the page <b>MediaWiki:Common.js</b> on your wiki and click Edit.</li>
+        <li>Paste the code at the end and save. Reload any page to see the badge in the footer.</li></ol></details>
+      <details class="plat"><summary>phpBB</summary><ol>
+        <li>Open <code>styles/prosilver/template/overall_footer.html</code> (or the same file in your style's folder) with your host's file manager or FTP.</li>
+        <li>Paste the code just above <code>&lt;/body&gt;</code> and save.</li>
+        <li>In the Admin Control Panel, click <b>Purge the cache</b> → Run now. Note that updating your style can replace this file, so add the code again after an update.</li></ol></details>
+      <details class="plat"><summary>Something else, or rather not do it yourself?</summary><p>Most platforms let you add a bit of HTML to the footer, and the plain website code works there. Stuck? Reply to your badge email and we'll walk you through it. If you've given us temporary admin access for a cleanup, we can add the badge for you while we're there.</p></details>
+      <p style="margin-top:12px">If scripts are blocked, visitors see a plain text link to your verify page instead.</p>
+    </div>
 
     <div class="finding"><h2>How fakes get caught</h2><p>The badge always links to <a href="/verify/">otherink.com/verify</a>, which checks our official list. If a site copies the badge without holding it, or keeps it after it lapses, the verify page says so. The script also refuses to show the badge on any domain other than the one listed. Spotted a badge that doesn't check out? Tell us at <a href="mailto:hello@otherink.com">hello@otherink.com</a>.</p></div>
   </div>
@@ -92,6 +122,31 @@
     <a href="/#audit" class="btn accent">Start with a free check</a> <a href="/verify/" class="btn" style="margin-top:26px">Verify a badge</a>
   </div>
 </section>
+
+<script>
+(function(){
+  var dom=document.getElementById('idom'),hEl=document.getElementById('snip-html'),mEl=document.getElementById('snip-mw');
+  function norm(d){return String(d||'').trim().toLowerCase().replace(/^https?:\/\//,'').replace(/\/.*$/,'').replace(/:\d+$/,'').replace(/^www\./,'').replace(/[^a-z0-9.\-]/g,'');}
+  function theme(){var r=document.querySelector('input[name=ithm]:checked');return r?r.value:'dark';}
+  function draw(){
+    var d=norm(dom.value)||'YOURDOMAIN.com',lt=theme()==='light';
+    hEl.textContent='<a class="otherink-badge" data-site="'+d+'"'+(lt?' data-theme="light"':'')+' href="https://otherink.com/verify/?site='+d+'">Human community, monitored by Otherink</a>\n<script src="https://otherink.com/badge/badge.js" async></'+'script>';
+    mEl.textContent='/* Otherink Human Community badge */\n$(function () {\n  var f = document.querySelector(\'#footer, .mw-footer, #mw-footer\');\n  if (!f) return;\n  var a = document.createElement(\'a\');\n  a.className = \'otherink-badge\';\n  a.setAttribute(\'data-site\', \''+d+'\');\n'+(lt?'  a.setAttribute(\'data-theme\', \'light\');\n':'')+'  a.href = \'https://otherink.com/verify/?site='+d+'\';\n  a.textContent = \'Human community, monitored by Otherink\';\n  var box = document.createElement(\'div\');\n  box.style.margin = \'1em 0\';\n  box.appendChild(a);\n  f.appendChild(box);\n  mw.loader.load(\'https://otherink.com/badge/badge.js\');\n});';
+  }
+  var q=new URLSearchParams(location.search).get('site'); if(q)dom.value=norm(q);
+  dom.addEventListener('input',draw);
+  Array.prototype.forEach.call(document.querySelectorAll('input[name=ithm]'),function(r){r.addEventListener('change',draw);});
+  Array.prototype.forEach.call(document.querySelectorAll('button.copy'),function(b){
+    b.addEventListener('click',function(){
+      var txt=document.getElementById(b.getAttribute('data-for')).textContent;
+      function done(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o;},1600);}
+      if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(txt).then(done,fallback);}else fallback();
+      function fallback(){var ta=document.createElement('textarea');ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done();}catch(e){}document.body.removeChild(ta);}
+    });
+  });
+  draw();
+})();
+</script>
 
 <footer>
   <div class="wrap">

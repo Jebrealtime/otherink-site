@@ -58,13 +58,19 @@
 
   function hide(el) { el.style.display = "none"; el.setAttribute("aria-hidden", "true"); }
 
-  function run() {
-    var els = document.querySelectorAll("a.otherink-badge, .otherink-badge[data-site]");
+  var regPromise = null;
+  function registry() {
+    if (!regPromise) regPromise = fetch(REG, { cache: "no-cache" }).then(function (r) { return r.json(); });
+    return regPromise;
+  }
+
+  function process(els) {
     if (!els.length) return;
     var host = norm(location.hostname);
-    fetch(REG, { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (reg) {
+    registry().then(function (reg) {
       var sites = (reg && reg.sites) || [];
       Array.prototype.forEach.call(els, function (el) {
+        if (!el.parentNode) return;
         var want = norm(el.getAttribute("data-site"));
         var entry = null;
         for (var i = 0; i < sites.length; i++) {
@@ -76,9 +82,29 @@
       });
     }).catch(function () {
       /* Registry unreachable: leave the plain text link, which still points to the verify page. */
+      regPromise = null;
     });
   }
 
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run);
-  else run();
+  function scan() {
+    var found = document.querySelectorAll("a.otherink-badge:not([data-oi]), .otherink-badge[data-site]:not([data-oi])");
+    Array.prototype.forEach.call(found, function (el) { el.setAttribute("data-oi", "1"); });
+    process(found);
+  }
+
+  function start() {
+    scan();
+    /* Forums like Discourse redraw parts of the page without reloading it: pick up badges added later. */
+    if (window.MutationObserver) {
+      var queued = false;
+      new MutationObserver(function () {
+        if (queued) return;
+        queued = true;
+        setTimeout(function () { queued = false; scan(); }, 250);
+      }).observe(document.body, { childList: true, subtree: true });
+    }
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
+  else start();
 })();

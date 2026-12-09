@@ -281,3 +281,22 @@ section.faq p{font-size:16px;margin-top:6px}
 .vcard a{color:var(--accent-hi)}
 .vcard dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin-top:14px;font-size:14px}
 .vcard dt{color:var(--mute)}.vcard dd{color:var(--ink)}
+.inst{margin-top:16px;display:grid;gap:10px}
+.inst>label{font-size:14px;font-weight:600;color:var(--ink)}
+.inst>input{min-height:46px;padding:10px 16px;border:1px solid #344150;border-radius:12px;font:inherit;font-size:16px;background:var(--bg);color:var(--ink);max-width:420px}
+.ithm{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--soft);align-items:center}
+.ithm span{color:var(--ink);font-weight:600}
+.ithm label{display:inline-flex;gap:6px;align-items:center;cursor:pointer}
+.ithm input{accent-color:var(--accent)}
+.codebox{margin-top:16px}
+.cbh{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.cbh span{font-size:14px;font-weight:600;color:var(--ink)}
+.cbh .btn{min-height:38px;padding:6px 16px;font-size:14px}
+.codebox .snip{margin-top:10px;white-space:pre-wrap;word-break:break-all}
+.plat{border-top:1px solid var(--line);padding:14px 0}
+.plat:first-of-type{margin-top:8px}
+.plat summary{cursor:pointer;font:600 17px/1.3 "Inter Tight",Inter,sans-serif;color:var(--ink)}
+.plat summary::marker{color:var(--accent-hi)}
+.plat ol{margin:10px 0 0 20px;font-size:15px;color:var(--soft);display:grid;gap:6px}
+.plat p{font-size:15px;margin-top:10px}
+.plat b{color:var(--ink);font-weight:600}
