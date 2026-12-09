@@ -18,6 +18,8 @@ In 2026, groups of autonomous AI agents used ordinary public sites as coordinati
 - [Home](https://otherink.com/): what Otherink does, how the free check works, why Otherink, founding offer, FAQ
 - [Public findings](https://otherink.com/findings.html): published cases under the disclosure policy
 - [Disclosure policy](https://otherink.com/disclosure.html): how findings are reported and published
+- [Guide: How to tell an AI agent from a real member](https://otherink.com/guides/ai-agent-or-real-member.html): signals forum and wiki owners can check themselves
+- [Guide: Bots still registering despite CAPTCHA?](https://otherink.com/guides/bots-registering-despite-captcha.html): why CAPTCHA and sign-up questions fail, and layers that still help
 
 ## Sources cited on the site
 - https://en.wikipedia.org/wiki/2026_OpenAI_agent_cyberattacks
