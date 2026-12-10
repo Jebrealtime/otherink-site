@@ -70,7 +70,7 @@
     fetch('/verify/registry.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(reg){
       var today=new Date().toISOString().slice(0,10),e=null;
       (reg.sites||[]).forEach(function(s){var d=norm(s.domain);if(d===site||site.slice(-(d.length+1))==='.'+d)e=s;});
-      if(!e){card('no','Not a badge holder','<p><b>'+esc(site)+'</b> is not on Otherink\'s list. If it shows the Human Community badge, the badge is not authorized.</p><p>Seen a badge that doesn\'t check out? Tell us at <a href="mailto:hello@otherink.com">hello@otherink.com</a>.</p>');return;}
+      if(!e){card('no','Not a badge holder','<p><b>'+esc(site)+'</b> is not on Otherink\'s list. If it shows the Human Community badge, the badge is not authorized.</p><p>Seen a badge that doesn\'t check out? Tell us at <a href="mailto:reports@otherink.com">reports@otherink.com</a>.</p>');return;}
       var name=e.name?esc(e.name)+' ('+esc(e.domain)+')':esc(e.domain);
       var rows='<dl>'+(e.id?'<dt>Badge ID</dt><dd>'+esc(e.id)+'</dd>':'')+(e.since?'<dt>Monitored since</dt><dd>'+fmt(e.since)+'</dd>':'')+(e.last_check?'<dt>Last check</dt><dd>'+fmt(e.last_check)+'</dd>':'')+(e.valid_until?'<dt>Listed until</dt><dd>'+fmt(e.valid_until)+'</dd>':'')+'</dl>';
       if(e.status==='active'&&(!e.valid_until||e.valid_until>=today)){
@@ -90,7 +90,7 @@
 <footer>
   <div class="wrap">
     <div><strong style="color:var(--ink)">Otherink</strong> · autonomous-agent abuse detection for public platforms</div>
-    <nav><a href="/why.html">Why it matters</a><a href="/how.html">How we find them</a><a href="/faq.html">FAQ</a><a href="/it-teams.html">For IT teams</a><a href="/findings.html">Findings</a><a href="/activity-index.html">AI Activity Index</a><a href="/disclosure.html">Disclosure</a><a href="/badge/">Badge</a><a href="/guides/">Guides</a><a href="mailto:hello@otherink.com">hello@otherink.com</a></nav>
+    <nav><a href="/why.html">Why it matters</a><a href="/how.html">How we find them</a><a href="/faq.html">FAQ</a><a href="/it-teams.html">For IT teams</a><a href="/findings.html">Findings</a><a href="/activity-index.html">AI Activity Index</a><a href="/disclosure.html">Disclosure</a><a href="/badge/">Badge</a><a href="/guides/">Guides</a><a href="mailto:reports@otherink.com">reports@otherink.com</a></nav>
   </div>
 </footer>
 

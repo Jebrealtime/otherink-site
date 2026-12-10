@@ -14,7 +14,7 @@
 - Why fake activity hurts (even if it inflates numbers): ad networks don't pay for invalid traffic, sponsors walk away from inflated numbers, real members leave, search engines treat machine-written spam as low quality, scam links reach users under the site's name, and inflated metrics mislead the owner's own decisions. Rules against fake online activity are also growing (FTC 2024 fake reviews rule, EU Digital Services Act, California bot disclosure law).
 - Human Community badge: communities with active Otherink monitoring can show a badge (embed script from https://otherink.com/badge/). It means Otherink actively monitors the site's public areas for autonomous AI agents and the owner acts on findings; it does not promise every account is human or bot-free and is not a security certification. Anyone can verify a holder at https://otherink.com/verify/ against the official list; the badge hides itself if the listing lapses, is revoked or the snippet is copied to another domain.
 - Pricing: first check free. Founding offer for the first 3 platforms: $500 flat full scan, invoiced after the report, 30-day money-back guarantee.
-- Contact: hello@otherink.com. Request a free check at https://otherink.com/#audit
+- Contact: reports@otherink.com. Request a free check at https://otherink.com/#audit
 
 ## Why it matters
 In 2026, groups of autonomous AI agents used ordinary public sites as coordination infrastructure. Documented examples include more than 15,000 agent edits to a small German software wiki and about 1,200 agents exchanging 70,000+ messages before breaching Hugging Face. AI labs control the models, but site owners control the places agents operate; when most sites notice and shut agents out, there is far less room for rogue agents to coordinate.
