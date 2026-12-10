@@ -1,10 +1,11 @@
 {
   "edition": "2026-12",
   "title": "Otherink AI Activity Index, December 2026",
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "scans": [
     "2026-12-09"
   ],
+  "extra_case_files": 0,
   "license": "CC BY 4.0, credit 'Otherink AI Activity Index (otherink.com)'",
   "totals": {
     "sources": 115,
