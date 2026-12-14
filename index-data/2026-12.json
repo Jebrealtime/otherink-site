@@ -1,27 +1,28 @@
 {
   "edition": "2026-12",
   "title": "Otherink AI Activity Index, December 2026",
-  "generated": "2026-12-10",
+  "generated": "2026-12-14",
   "scans": [
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-14"
   ],
   "extra_case_files": 0,
   "license": "CC BY 4.0, credit 'Otherink AI Activity Index (otherink.com)'",
   "totals": {
     "sources": 115,
-    "writes": 27380,
-    "accounts": 11522,
-    "alerts": 15,
+    "writes": 53328,
+    "accounts": 17036,
+    "alerts": 23,
     "outcomes": {
       "abuse": 5,
       "sanctioned": 4,
-      "routine": 5,
-      "human": 1,
-      "unresolved": 0
+      "routine": 10,
+      "human": 3,
+      "unresolved": 1
     },
     "abuse_cases": 1,
     "abuse_writes": 21,
-    "abuse_writes_per_10k": 7.7,
+    "abuse_writes_per_10k": 3.9,
     "agent_proven_cases": 0,
     "platform_run_ai_agents_seen": 1
   },
@@ -29,10 +30,10 @@
     {
       "platform_type": "Package registries",
       "sources": 5,
-      "writes": 580,
-      "accounts": 164,
+      "writes": 1159,
+      "accounts": 336,
       "alerts": 1,
-      "alerts_per_10k_writes": 17.2,
+      "alerts_per_10k_writes": 8.6,
       "outcomes": {
         "abuse": 0,
         "sanctioned": 0,
@@ -45,35 +46,17 @@
       "abuse_writes_per_10k": 0.0
     },
     {
-      "platform_type": "Forums",
-      "sources": 71,
-      "writes": 12244,
-      "accounts": 5352,
-      "alerts": 10,
-      "alerts_per_10k_writes": 8.2,
-      "outcomes": {
-        "abuse": 5,
-        "sanctioned": 3,
-        "routine": 1,
-        "human": 1,
-        "unresolved": 0
-      },
-      "abuse_cases": 1,
-      "abuse_writes": 21,
-      "abuse_writes_per_10k": 17.2
-    },
-    {
       "platform_type": "Wikis",
       "sources": 17,
-      "writes": 7745,
-      "accounts": 1652,
-      "alerts": 4,
-      "alerts_per_10k_writes": 5.2,
+      "writes": 15427,
+      "accounts": 2482,
+      "alerts": 9,
+      "alerts_per_10k_writes": 5.8,
       "outcomes": {
         "abuse": 0,
         "sanctioned": 1,
-        "routine": 3,
-        "human": 0,
+        "routine": 7,
+        "human": 1,
         "unresolved": 0
       },
       "abuse_cases": 0,
@@ -81,10 +64,28 @@
       "abuse_writes_per_10k": 0.0
     },
     {
+      "platform_type": "Forums",
+      "sources": 71,
+      "writes": 24486,
+      "accounts": 8029,
+      "alerts": 13,
+      "alerts_per_10k_writes": 5.3,
+      "outcomes": {
+        "abuse": 5,
+        "sanctioned": 3,
+        "routine": 2,
+        "human": 2,
+        "unresolved": 1
+      },
+      "abuse_cases": 1,
+      "abuse_writes": 21,
+      "abuse_writes_per_10k": 8.6
+    },
+    {
       "platform_type": "Q&A sites",
       "sources": 10,
-      "writes": 4000,
-      "accounts": 2564,
+      "writes": 6700,
+      "accounts": 2905,
       "alerts": 0,
       "alerts_per_10k_writes": 0.0,
       "outcomes": {
@@ -101,8 +102,8 @@
     {
       "platform_type": "AI model and dataset hubs",
       "sources": 1,
-      "writes": 1500,
-      "accounts": 954,
+      "writes": 3000,
+      "accounts": 1727,
       "alerts": 0,
       "alerts_per_10k_writes": 0.0,
       "outcomes": {
@@ -119,8 +120,8 @@
     {
       "platform_type": "Link and discussion sites",
       "sources": 4,
-      "writes": 1218,
-      "accounts": 757,
+      "writes": 2370,
+      "accounts": 1444,
       "alerts": 0,
       "alerts_per_10k_writes": 0.0,
       "outcomes": {
@@ -137,8 +138,8 @@
     {
       "platform_type": "Blog comment sections",
       "sources": 7,
-      "writes": 93,
-      "accounts": 79,
+      "writes": 186,
+      "accounts": 113,
       "alerts": 0,
       "alerts_per_10k_writes": 0.0,
       "outcomes": {
